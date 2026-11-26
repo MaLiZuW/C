@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172523;
+  background: #f5f5f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #172523;
+  --muted: #79827e;
+  --canvas: #f5f5f1;
+  --line: #e5e7e1;
+  --green: #b7f36a;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #b7f36a; color: #172523; }
+
+.font-display { font-family: 'Space Grotesk', sans-serif; }
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: #d4d9d2 transparent; }
+.board-scroll { scrollbar-width: thin; scrollbar-color: #d4d9d2 transparent; }
+.board-scroll::-webkit-scrollbar { height: 8px; }
+.board-scroll::-webkit-scrollbar-thumb { border-radius: 8px; background: #d4d9d2; }
+.enter { animation: enter 420ms cubic-bezier(.2,.8,.2,1) both; }
+@keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
